@@ -4,7 +4,7 @@ I am **Ragini Sharma**, a Backend Developer and an Open Source Enthusiast.
 
 **Currently:**
 
-💼 Backend Developer Intern @ [Diamante](https://www.diamante.io/)
+💼 Open Source Contributor @OpenStack
 
 🎓 Final Year Student
 
