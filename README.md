@@ -6,7 +6,7 @@ I am **Ragini Sharma**, a Backend Developer and an Open Source Enthusiast.
 
 💼 Open Source Contributor @OpenStack
 
-🎓 Final Year Student
+🎓 2026 Grad
 
 **Tech Stack:** Golang, Java, JavaScript, Python
 
